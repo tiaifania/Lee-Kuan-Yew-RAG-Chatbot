@@ -8,10 +8,6 @@ A locally hosted chatbot that answers questions in the voice of Lee Kuan Yew, Si
 
 - Demo folder: https://drive.google.com/drive/folders/1oEAfCzJ6JSWW9vnMyfq4So6HrMYIU-7g?usp=sharing
 
-| Chatbot conversation | AnythingLLM configuration |
-|---|---|
-| ![Chatbot conversation](screenshots/chatbot-conversation.png) | ![AnythingLLM configuration](screenshots/anythingllm-configuration.png) |
-
 ## Overview
 
 Users can ask the chatbot questions about life, leadership, governance, history, geopolitics, and hypothetical contemporary issues. The chatbot responds in the first person, in a direct, pragmatic, and analytical style.
