@@ -9,12 +9,12 @@ A customized system prompt is also used to guide the model's responses. It instr
 
 2. Data Sources
 The knowledge base consists of six PDF documents containing speeches, interviews, and written material related to Lee Kuan Yew:
-1. Lee Kuan Yew – Speeches – HKU Honorary Graduates*
-2. Lee Kuan Yew: The Man and His Ideas*
-3. Transcript of the Speech by the Prime Minister Mr. Lee Kuan Yew in English at the Serangoon Gardens Circus on Saturday, 11th December, 1965*
-4. Transcript of Speech by the Prime Minister, Mr. Lee Kuan Yew, at a Convocation Dinner of the University of Singapore, held at Adelphi Hotel on 19th June, 1967*
-5. Transcript of Speech by the Prime Minister, Mr. Lee Kuan Yew, at a Dinner held at the Tanjong Pagar Community Centre, in Honour of National Servicemen on 15th September, 1968*
-6. Transcript of an Interview Given by the Prime Minister, Mr. Lee Kuan Yew, at NZBC House on 11th March, 1965*
+  1. Lee Kuan Yew – Speeches – HKU Honorary Graduates*
+  2. Lee Kuan Yew: The Man and His Ideas*
+  3. Transcript of the Speech by the Prime Minister Mr. Lee Kuan Yew in English at the Serangoon Gardens Circus on Saturday, 11th December, 1965*
+  4. Transcript of Speech by the Prime Minister, Mr. Lee Kuan Yew, at a Convocation Dinner of the University of Singapore, held at Adelphi Hotel on 19th June, 1967*
+  5. Transcript of Speech by the Prime Minister, Mr. Lee Kuan Yew, at a Dinner held at the Tanjong Pagar Community Centre, in Honour of National Servicemen on 15th September, 1968*
+  6. Transcript of an Interview Given by the Prime Minister, Mr. Lee Kuan Yew, at NZBC House on 11th March, 1965*
 
 Additional online references were used to support the research and collection of relevant materials:
 - [Prime Minister's Office Singapore – Mr. Lee Kuan Yew](https://www.pmo.gov.sg/about-us/past-prime-ministers/mr-lee-kuan-yew/)
